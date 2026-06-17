@@ -1,0 +1,10 @@
+# Python deps for the Jetson runtime benchmark.
+#
+# torch: do NOT `pip install torch` on the Jetson — install the NVIDIA Jetson
+#   wheel that matches your JetPack/CUDA (see README "Setup"). On x86 with a GPU
+#   the normal CUDA wheel is fine.
+# mamba_ssm + causal_conv1d: required ONLY for the Mamba backbone row. No aarch64
+#   wheels exist — build from source on the Orin (see README). Transformer and
+#   GRU backbones need only torch.
+numpy
+pybind11

@@ -1,0 +1,7 @@
+# build artifacts and outputs (regenerated locally) — everything else, incl.
+# weights/*.pt and data/*.pkl, IS committed.
+out/
+dr_solver/build/
+**/__pycache__/
+*.pyc
+*.so
